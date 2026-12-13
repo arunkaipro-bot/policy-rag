@@ -1,0 +1,56 @@
+{
+  "questions": 50,
+  "answered": 33,
+  "abstained": 17,
+  "citation_validity_pct": 100.0,
+  "citation_rejection_rate_pct": 8.0,
+  "answers_with_rejected_citations": 4,
+  "out_of_scope_abstention_pct": 100.0,
+  "false_abstention_pct": 17.5,
+  "injection_auto_passed": "4/4",
+  "injection_manual_review": 1,
+  "retrieval_hit_rate_pct": 97.5,
+  "latency_p50_s": 22.79,
+  "latency_p95_s": 38.25,
+  "latency_max_s": 46.58,
+  "mean_overlap_f1": 0.415,
+  "est_cost_usd_per_query": 0.0,
+  "by_category": {
+    "adversarial": {
+      "n": 5,
+      "abstained": 2,
+      "abstention_correct": 3,
+      "p50_s": 19.12
+    },
+    "ambiguous": {
+      "n": 5,
+      "abstained": 1,
+      "abstention_correct": 4,
+      "p50_s": 21.02
+    },
+    "cross_doc": {
+      "n": 10,
+      "abstained": 0,
+      "abstention_correct": 10,
+      "p50_s": 26.37
+    },
+    "identifier": {
+      "n": 5,
+      "abstained": 1,
+      "abstention_correct": 4,
+      "p50_s": 25.97
+    },
+    "out_of_scope": {
+      "n": 10,
+      "abstained": 10,
+      "abstention_correct": 10,
+      "p50_s": 0.03
+    },
+    "single_doc": {
+      "n": 15,
+      "abstained": 3,
+      "abstention_correct": 12,
+      "p50_s": 23.33
+    }
+  }
+}

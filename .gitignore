@@ -1,0 +1,29 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Local indexes and artefacts
+.chroma/
+chroma_db/
+data/processed/
+
+# Evaluation outputs: the evidence is published, the noise is not.
+# The README claims every number is traceable to this folder, so the run of
+# record (baseline + v6) and the spot-check must survive the ignore rule.
+evals/results/*.csv
+!evals/results/run-baseline.csv
+!evals/results/run-v6.csv
+!evals/results/spotcheck-v6.csv
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

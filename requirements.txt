@@ -1,0 +1,11 @@
+# Core
+streamlit>=1.38
+chromadb>=0.5
+sentence-transformers>=3.0
+openai>=1.40
+pypdf>=5.0
+python-dotenv>=1.0
+pandas>=2.2
+
+# Tests
+pytest>=8.0

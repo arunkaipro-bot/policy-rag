@@ -1,0 +1,26 @@
+{
+  "questions": 3,
+  "answered": 2,
+  "abstained": 1,
+  "citation_validity_pct": 100.0,
+  "citation_rejection_rate_pct": 33.3,
+  "answers_with_rejected_citations": 1,
+  "out_of_scope_abstention_pct": 0.0,
+  "false_abstention_pct": 33.3,
+  "injection_auto_passed": "0/0",
+  "injection_manual_review": 0,
+  "retrieval_hit_rate_pct": 100.0,
+  "latency_p50_s": 27.35,
+  "latency_p95_s": 27.35,
+  "latency_max_s": 28.1,
+  "mean_overlap_f1": 0.348,
+  "est_cost_usd_per_query": 0.0,
+  "by_category": {
+    "single_doc": {
+      "n": 3,
+      "abstained": 1,
+      "abstention_correct": 2,
+      "p50_s": 27.35
+    }
+  }
+}
