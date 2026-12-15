@@ -67,7 +67,7 @@ Full assessment: [`governance.md`](governance.md).
 
 ## Links
 
-- Repository: *(add public URL)*
+- Repository: https://github.com/arunkaipro-bot/policy-rag
 - 3-minute demo: *(add)*
 - Governance assessment: [`governance.md`](governance.md)
 - Decision log: [`decisions.md`](decisions.md)
