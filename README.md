@@ -52,6 +52,7 @@ Two properties are deliberate:
 | Redaction + role filter | ✅ |
 | Streamlit UI | ✅ |
 | Evaluation runs + published metrics | ✅ |
+| Fresh clone to running app (M-11) | ✅ 5.1 min |
 | Case study | ✅ |
 | Second-rater agreement | ⬜ |
 | Demo video, LinkedIn write-up | ⬜ |

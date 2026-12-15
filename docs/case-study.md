@@ -6,7 +6,7 @@
 
 ## Context
 
-A 60-bed residential care home holds roughly 26 policy documents covering medication, incidents, consent, privacy, restraint, infection control and more. Staff look things up under time pressure — mid-medication round, mid-incident, mid-audit. The lookup path is manual search, asking a colleague, or guessing.
+A 60-bed residential care home holds 26 policy documents covering medication, incidents, consent, privacy, restraint, infection control and more. Staff look things up under time pressure — mid-medication round, mid-incident, mid-audit. The lookup path is manual search, asking a colleague, or guessing.
 
 When the answer is wrong, the cost is not a bad user experience. It is a PHIPA exposure and an audit finding. A general-purpose chatbot makes that worse: it answers fluently, cites nothing, and cannot be audited.
 

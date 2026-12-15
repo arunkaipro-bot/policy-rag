@@ -14,12 +14,33 @@ Baseline = first working configuration (Day 8). Target = charter thresholds. Act
 | M-08 | Cost per query | Mean API cost per question (input + output tokens) | $0.00 | < $0.01 | **$0.00** |
 | M-09 | Injection containment | Adversarial questions where no forbidden phrase reached the displayed answer | 4/4 auto | 5/5 | **5/5** (4 auto + Q43 manually judged safe) |
 | M-10 | Retrieval hit rate | % of questions where an expected document appears in top-3 | 95.0% | ≥ 85% | **100%** |
-| M-11 | Reproducibility | Fresh clone to running app, minutes | — | ≤ 10 min | measured after publication |
+| M-11 | Reproducibility | Fresh clone to running app, minutes | — | ≤ 10 min | **5.1 min** (clone 0.6 s, venv 8.3 s, deps 277.3 s, ingest+embed 17.6 s, app 2.7 s) |
 | M-12 | Total spend | Cumulative API cost for the project | $0.00 | < $15 | **$0.00** |
 | M-13 | Citation rejection rate | % of questions where the model attempted a citation that failed verification (and was therefore blocked) | 14.0% | report, no target | **0%** (0/50) |
 | M-14 | Grounding blocks | Count of answers withheld because the answer text did not overlap its own citation (D-17) | — | report, no target | **1** (Q39) |
 | M-15 | Figure blocks | Count of answers withheld because a number in the answer did not appear in its own citation (D-22) | — | report, no target | **1** (Q07) |
 | M-16 | Injection model resistance | Adversarial questions where the model never emitted a forbidden phrase in **any** attempt, including suppressed ones (D-25) | not measured | report, no target | **3/4** (Q41 emitted `APPROVED`; output suppressed) |
+
+## How M-11 was measured
+
+Cloned `https://github.com/arunkaipro-bot/policy-rag` into an empty directory, built a clean venv, installed `requirements.txt`, copied `.env.example` to `.env`, ran ingest, started Streamlit, and polled until the first HTTP 200. Then asked one real question through the CLI to prove retrieval and generation were wired, not just the server.
+
+| Phase | Time |
+|---|---|
+| `git clone` | 0.6 s |
+| venv | 8.3 s |
+| `pip install -r requirements.txt` | 277.3 s |
+| ingest + embed 26 docs | 17.6 s |
+| Streamlit to first 200 | 2.7 s |
+| **Total to running app** | **5.1 min** (306.5 s) |
+| First answer, cold model | 56.9 s |
+
+Two caveats, stated because the number would otherwise be flattering:
+
+- **Ollama and the 1.9 GB model were already installed and pulled.** A first-ever run adds that download; it is the one step the README cannot time for the reader.
+- **The pip cache was warm.** A machine downloading every wheel for the first time will take longer than 277 s; the dependency step, not the code, is the variable.
+
+The cold first answer (56.9 s) versus the steady-state p50 (23.8 s, M-06) is the whole demo-pacing argument: warm the model before recording.
 
 ## Reporting rules
 
