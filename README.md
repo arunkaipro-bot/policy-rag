@@ -139,14 +139,16 @@ Displayed citation validity is **100% by construction** — the pipeline refuses
 | Document | What it demonstrates |
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | Scope, 8 success criteria, 5 gates, stop conditions |
-| [`docs/business-case.md`](docs/business-case.md) | $45k status-quo cost, $15 build, sensitivity analysis |
-| [`docs/requirements.md`](docs/requirements.md) | 12 functional + 6 non-functional requirements, MoSCoW, traceability |
+| [`docs/business-case.md`](docs/business-case.md) | $45k status-quo cost, $15 envelope ($0 actually spent), sensitivity analysis |
+| [`docs/requirements.md`](docs/requirements.md) | 15 functional + 7 non-functional requirements, MoSCoW, traceability |
 | [`docs/raid.md`](docs/raid.md) | 9 risks, 4 assumptions, live issues, dependencies |
 | [`docs/roadmap.md`](docs/roadmap.md) | 15-day plan with gates and a pre-agreed cut list |
-| [`docs/metrics.md`](docs/metrics.md) | 12 metrics + human spot-check protocol + CPU benchmark |
+| [`docs/metrics.md`](docs/metrics.md) | 16 metrics + human spot-check protocol + CPU benchmark |
 | [`docs/governance.md`](docs/governance.md) | Data flows, PHIPA principle mapping, honest gaps |
 | [`docs/adoption.md`](docs/adoption.md) | Personas, barriers, pilot design, exit criteria |
-| [`docs/decisions.md`](docs/decisions.md) | 11 decisions with the alternative rejected |
+| [`docs/decisions.md`](docs/decisions.md) | 25 decisions with the alternative rejected |
+| [`docs/case-study.md`](docs/case-study.md) | One-page version for a hiring manager |
+| [`docs/demo-script.md`](docs/demo-script.md) | Shot list, narration, measured rehearsal timings |
 | [`docs/showcase-playbook.md`](docs/showcase-playbook.md) | How this project is presented |
 
 ## Design decisions worth arguing about
