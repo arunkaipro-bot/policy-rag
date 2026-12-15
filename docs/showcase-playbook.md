@@ -119,13 +119,13 @@ Record in one take, no edits except trimming the start. Captions on. No real dat
 
 **Format A — build log (during the project)**
 
-> I gave an AI assistant 50 healthcare policy questions and told it to refuse when unsure.
+> I gave an AI assistant 50 healthcare policy questions and told it to refuse when the documents don't support an answer.
 >
-> It refused 9 out of 10 out-of-scope questions and made 0 unsupported claims in audit.
+> It refused all 10 questions the corpus genuinely can't answer. It also produced 3 unsupported claims out of 33 answers, and those are in the repo too.
 >
 > The hard part wasn't the model. It was deciding what "correct" means before I wrote any code.
 >
-> Week 1 of 3. Repo in comments.
+> Fixed 50-question set, published per-question results, code in comments.
 
 **Format B — lesson learned (after)**
 
@@ -133,9 +133,11 @@ Record in one take, no edits except trimming the start. Captions on. No real dat
 >
 > In healthcare, a confident wrong answer is a liability, not a bug.
 >
-> So I built the opposite: an assistant that cites the clause or says "insufficient evidence."
+> So I built the opposite: an assistant that cites the exact clause or says "insufficient evidence."
 >
-> Result: 0 unsupported claims across 50 audited questions, 90% correct refusal, under $0.01 per query.
+> Then I audited it on 50 fixed questions. It refused all 10 questions the documents genuinely can't answer, rejected 0% of the citations it showed — and still produced 3 unsupported claims, which I published next to the good numbers.
+>
+> That last figure is the point: a demo that can't fail isn't evidence.
 >
 > Three things I'd tell any PM starting an AI project: [1] [2] [3]
 >
@@ -149,13 +151,20 @@ Place a **Selected AI Projects** block immediately under the summary — it refr
 
 ```
 SELECTED AI PROJECTS
-Citation-first Healthcare Policy Assistant (github.com/... | demo)
-  - Scoped and delivered a RAG assistant over 50+ policy documents with enforced
-    citations, PHIPA-aligned redaction and role-based retrieval; 0 unsupported
-    claims across a 50-question audit, 90%+ correct abstention, <$0.01/query.
-  - Produced charter, business case, RAID log, governance assessment and adoption
-    plan; shipped v1.0 in 3 weeks on a $15 budget.
+Citation-first Policy Assistant — github.com/arunkaipro-bot/policy-rag
+  - Built a retrieval-augmented assistant over 26 synthetic healthcare policy
+    documents with enforced citation verification, four abstention gates,
+    PHIPA-style redaction and role-based retrieval; audited on a fixed
+    50-question set — 0% of displayed citations rejected, 10/10 correct
+    refusals on questions the corpus cannot answer, and 3 unsupported claims
+    published rather than hidden.
+  - Ran it as a programme of work: charter, business case, MoSCoW requirements,
+    RAID log, governance assessment and adoption plan; delivered on CPU at
+    $0.00 inference cost with a named limitation for every target missed.
 ```
+
+Numbers map to `evals/results/summary-v6.md` and `docs/metrics.md`; keep them
+identical to those files or the claim is no longer traceable.
 
 Rules: two bullets max per project; every number traceable to a published table; link on the project line, not in the bullet text.
 
@@ -213,10 +222,10 @@ Then show the decision log. It is the evidence that the judgement was yours.
 
 | Impresses | Doesn't |
 |---|---|
-| "0 unsupported claims across 50 audited answers" | "95% accuracy" (undefined) |
-| "90% correct refusal, 8% false refusal" | "Works well" |
+| "3 unsupported claims out of 33 answers, each one named" | "95% accuracy" (undefined) |
+| "100% refusal on out-of-scope, 15.4% false abstention" | "Works well" |
 | "< $0.01 per query, measured over 50 runs" | "Cheap to run" |
-| "p50 2.4 s, p95 4.1 s" | "Fast" |
+| "p50 23.8 s, p95 40.4 s on CPU" | "Fast" |
 | "Reduced lookup time 40% in a timed comparison" | "Saves time" |
 | "Evaluated 12 vendors on 40 criteria" | "Researched options" |
 

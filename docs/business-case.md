@@ -72,3 +72,7 @@ Proceed to a **3-week proof of value**. Success is defined by the charter thresh
 - **Adoption risk** — mitigated by co-designing with the clinical educator and embedding the tool in existing workflows.
 - **Trust risk** — a single confident wrong answer destroys credibility; mitigated by aggressive abstention and visible citations.
 - **Data risk** — any PHI leak is disqualifying; mitigated by redaction, synthetic corpus and no logging of raw input.
+
+---
+
+*Actuals at v1.0 delivery: cash cost **$0.00**, not the $15 envelope — the local-model option (D-07) removed the API line entirely. Cost per query is $0.00, floor-set by electricity. Everything else in this case is modelled, not measured; see `docs/metrics.md` for what was actually measured.*
