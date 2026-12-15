@@ -145,6 +145,8 @@ Record in one take, no edits except trimming the start. Captions on. No real dat
 
 Rules: first line is the hook (only ~2 lines show before "see more"), one idea per post, no hashtag walls, link in the first comment, reply to every comment for 2 hours.
 
+Final, number-checked versions with hooks, first comment and a "do not say" list: [`linkedin-post.md`](linkedin-post.md).
+
 ### 5.6 Resume section
 
 Place a **Selected AI Projects** block immediately under the summary — it reframes a 25-year career as "and now AI" rather than burying it at the bottom.
