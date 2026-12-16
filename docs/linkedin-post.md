@@ -3,9 +3,24 @@
 Everything below is checked against `docs/metrics.md`. If a number changes, change it here
 too, or the post becomes the one artefact in the project that isn't traceable.
 
-**Post when:** the 3-minute video is uploaded and the repo link works. Not before.
+**Post when:** the repo link works. Media is optional — pick one of the two options in the next
+section. No video is required.
 
 ---
+
+## Media: pick one, both work without a camera
+
+| Option | Asset | Why |
+|---|---|---|
+| **A. Document carousel** (recommended) | `docs/video/carousel.pdf` — 6 slides, 1080x1350, 566 KB | LinkedIn treats it as a native document, shows all 6 slides on swipe, and keeps people on the platform. It carries the narrative a video would, with no recording |
+| **B. Single image** | `docs/video/answer-citation.png` | One glance, one proof. Slightly less reach than a carousel, zero effort |
+
+To post option A: **Create post → Add media → Add a document**. Upload the PDF, title it
+*A policy assistant that refuses to guess*, and LinkedIn paginates it automatically. Keep the
+post text identical to the section above — the deck replaces the video, not the words.
+
+Do not upload the PDF as a file attachment; it must be added as a **document** to become a
+carousel.
 
 ## The post
 
@@ -40,7 +55,6 @@ too, or the post becomes the one artefact in the project that isn't traceable.
 ## First comment (post immediately, then pin)
 
 > Repo: https://github.com/arunkaipro-bot/policy-rag
-> Video: [paste link]
 >
 > The per-question results, including the three unsupported claims and the six false
 > abstentions, are in `evals/results/` — not just the summary. `docs/metrics.md` has all 16

@@ -1,5 +1,9 @@
 # Capture checklist — faceless 3-minute demo
 
+**You do not need this if you are posting the carousel.** `docs/video/carousel.pdf` is the
+record-free launch option: six slides, no camera, no microphone, no editing. Use this page only
+when you are ready to record the walkthrough later.
+
 Companion to [`demo-script.md`](demo-script.md) and [`demo-rehearsal.md`](demo-rehearsal.md).
 The caption file `docs/video/captions.srt` is the **authority on timing**: record generously,
 then trim each clip to the caption cue. Do not try to hit 34 seconds live.

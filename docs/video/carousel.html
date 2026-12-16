@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  html,body{margin:0;padding:0;background:#0b1220;}
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;color:#f5f7fa;}
+  .slide{
+    width:1080px;height:1350px;position:relative;overflow:hidden;background:#0b1220;
+    page-break-after:always;break-after:page;display:flex;flex-direction:column;
+  }
+  .slide:last-child{page-break-after:auto;break-after:auto;}
+  .glow{position:absolute;border-radius:50%;}
+  .glow.a{width:900px;height:900px;right:-320px;top:-360px;
+    background:radial-gradient(circle,rgba(76,154,255,.22) 0%,rgba(76,154,255,0) 62%);}
+  .glow.b{width:900px;height:900px;left:-380px;bottom:-420px;
+    background:radial-gradient(circle,rgba(76,154,255,.16) 0%,rgba(76,154,255,0) 62%);}
+  .grid{position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:72px 72px;}
+  .pad{position:relative;padding:104px 84px 84px;height:100%;display:flex;flex-direction:column;}
+  .kicker{font-size:20px;letter-spacing:.2em;text-transform:uppercase;color:#4c9aff;font-weight:600;}
+  h1{font-size:72px;line-height:1.08;margin:50px 0 0;font-weight:650;letter-spacing:-.018em;}
+  .lead{font-size:32px;line-height:1.5;color:#a9b8cc;margin-top:36px;max-width:900px;}
+  .accent{width:92px;height:6px;background:#4c9aff;border-radius:3px;margin-top:44px;}
+  .foot{margin-top:auto;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);
+        display:flex;justify-content:space-between;align-items:flex-end;
+        font-size:20px;color:#6c7d94;letter-spacing:.03em;}
+  .mono{font-family:Consolas,"Cascadia Mono",monospace;}
+
+  .qcard{margin-top:auto;margin-bottom:46px;border-left:5px solid #2f6fb5;
+    background:rgba(76,154,255,.08);padding:28px 32px;border-radius:0 10px 10px 0;}
+  .qcard .src{font-size:18px;letter-spacing:.13em;text-transform:uppercase;color:#7fb0ea;font-weight:600;margin-bottom:12px;}
+  .qcard p{margin:0;font-size:27px;line-height:1.45;color:#c8d6e8;font-family:Consolas,"Cascadia Mono",monospace;}
+
+  .gates{margin-top:52px;display:flex;flex-direction:column;gap:34px;}
+  .gate{display:flex;gap:24px;align-items:flex-start;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;}
+  .gate .i{font-family:Consolas,monospace;font-size:28px;color:#4c9aff;font-weight:600;min-width:36px;}
+  .gate .t{font-size:36px;line-height:1.25;font-weight:600;}
+  .gate .d{font-size:27px;line-height:1.45;color:#93a4ba;margin-top:8px;}
+
+  .shotwrap{margin-top:44px;border:1px solid rgba(255,255,255,.16);border-radius:10px;overflow:hidden;background:#fff;}
+  .shotwrap img{display:block;width:100%;height:auto;}
+
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:40px 48px;margin-top:60px;}
+  .stat{border-top:2px solid rgba(255,255,255,.14);padding-top:22px;}
+  .stat .n{font-size:80px;font-weight:650;letter-spacing:-.025em;line-height:1;}
+  .stat .n small{font-size:30px;font-weight:400;color:#9fb0c7;}
+  .stat .l{font-size:25px;color:#9fb0c7;margin-top:12px;line-height:1.35;}
+  .stat.miss .n{color:#f0a94c;}
+
+  .lessons{margin-top:54px;display:flex;flex-direction:column;gap:42px;}
+  .lesson{display:flex;gap:22px;}
+  .lesson .i{font-size:30px;font-weight:700;color:#4c9aff;min-width:32px;}
+  .lesson .t{font-size:33px;line-height:1.45;}
+  .lesson .t b{color:#fff;}
+
+  .cta{margin-top:auto;padding-top:34px;border-top:1px solid rgba(255,255,255,.14);}
+  .cta .u{font-size:33px;color:#cfe0f5;font-family:Consolas,"Cascadia Mono",monospace;}
+  .cta .s{font-size:22px;color:#6c7d94;margin-top:14px;}
+
+  .callout{margin-top:46px;border-left:5px solid #4c9aff;background:rgba(76,154,255,.08);
+    padding:26px 30px;border-radius:0 10px 10px 0;}
+  .callout.warn{border-left-color:#f0a94c;background:rgba(240,169,76,.09);}
+  .callout .lab{font-size:18px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
+    color:#7fb0ea;margin-bottom:12px;}
+  .callout.warn .lab{color:#f0a94c;}
+  .callout p{margin:0;font-size:26px;line-height:1.5;color:#c8d6e8;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+  .chip{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:10px 20px;
+    font-size:22px;color:#a9b8cc;}
+  .chiplabel{margin-top:44px;font-size:18px;letter-spacing:.14em;text-transform:uppercase;
+    color:#5d6e85;font-weight:700;}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<div class="slide">
+  <div class="glow a"></div><div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">Portfolio project · healthcare policy RAG</div>
+    <h1>A policy assistant<br>that refuses<br>to guess</h1>
+    <div class="lead">26 synthetic policy documents. A local model. No API key, no data egress — and a citation behind every answer, or no answer at all.</div>
+    <div class="qcard">
+      <div class="src">MED-001 · section 5 · verified</div>
+      <p>"Medication administration must be documented in the eMAR within 15 minutes of administration"</p>
+    </div>
+    <div class="foot">
+      <div class="mono">github.com/arunkaipro-bot/policy-rag</div>
+      <div>1 / 6</div>
+    </div>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="slide">
+  <div class="glow b"></div><div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">The problem</div>
+    <h1>Most healthcare AI demos fail for one reason: they always answer.</h1>
+    <div class="lead">In a care home, a confident wrong answer is not a bad search result. It is a privacy incident and an audit finding.</div>
+    <div class="lead">A general chatbot makes that worse. It answers fluently, cites nothing, and cannot be audited.</div>
+    <div class="callout warn">
+      <div class="lab">A real failure, kept in the repo</div>
+      <p>Q21 attached a 24-hour deadline to the wrong actor. Every quote was genuine and every figure was in its citation — which is why this design ends with human review, not a claim of automatic correctness.</p>
+    </div>
+    <div class="foot">
+      <div>26 documents · 241 clauses · 50 questions</div>
+      <div>2 / 6</div>
+    </div>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="slide">
+  <div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">The design</div>
+    <h1>Cite the exact clause, or refuse.</h1>
+    <div class="gates">
+      <div class="gate"><div class="i">01</div><div><div class="t">Retrieval floor</div><div class="d">If nothing scores high enough, the model is never called.</div></div></div>
+      <div class="gate"><div class="i">02</div><div><div class="t">Citation verification</div><div class="d">The quote must exist in the retrieved chunk. Drift is repaired to the source span, not shown.</div></div></div>
+      <div class="gate"><div class="i">03</div><div><div class="t">Answer grounding</div><div class="d">The answer must actually discuss the clause it cites.</div></div></div>
+      <div class="gate"><div class="i">04</div><div><div class="t">Figure support</div><div class="d">Every number in the answer must appear in that same citation.</div></div></div>
+    </div>
+    <div class="callout">
+      <div class="lab">Net effect</div>
+      <p>Coverage went down. Trustworthiness went up. A question the documents cannot support is now a refusal, not a guess.</p>
+    </div>
+    <div class="foot"><div>Any gate can abstain.</div><div>3 / 6</div></div>
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="slide">
+  <div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">What it looks like</div>
+    <h1>One answer. One verified citation.</h1>
+    <div class="shotwrap"><img src="answer-citation-crop.png" alt="The app answering a medication question with a verified citation"></div>
+    <div class="lead" style="font-size:26px;margin-top:30px">The quote drifted by a clause number, so it was repaired to the exact source span. Nothing unverified reaches the screen.</div>
+    <div class="callout" style="margin-top:34px">
+      <div class="lab">Why it matters</div>
+      <p>A fabricated quote is rejected. A drifted one is repaired and flagged. The model is treated as an unreliable narrator, not an oracle.</p>
+    </div>
+    <div class="foot"><div>4 / 6</div></div>
+  </div>
+</div>
+
+<!-- 5 -->
+<div class="slide">
+  <div class="glow a"></div><div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">The evidence · 50 fixed questions</div>
+    <h1>What it actually scored.</h1>
+    <div class="stats">
+      <div class="stat"><div class="n">10 of 10</div><div class="l">out-of-scope questions refused</div></div>
+      <div class="stat"><div class="n">0 of 50</div><div class="l">citations failed verification</div></div>
+      <div class="stat miss"><div class="n">3 <small>of 33</small></div><div class="l">unsupported claims — published, not hidden</div></div>
+      <div class="stat miss"><div class="n">15.4%</div><div class="l">false abstention — a 10% target missed</div></div>
+    </div>
+    <div class="lead" style="font-size:26px;margin-top:44px">Ten questions were deliberately unanswerable. Five were adversarial. Both results are reported, including the two targets I missed.</div>
+    <div class="callout">
+      <div class="lab">The number I'd defend hardest</div>
+      <p>False abstention next to out-of-scope abstention. Either one alone can be gamed — refuse everything, and refusal accuracy looks perfect.</p>
+    </div>
+    <div class="foot"><div class="mono">evals/results/summary-v6.md · seed 42</div><div>5 / 6</div></div>
+  </div>
+</div>
+
+<!-- 6 -->
+<div class="slide">
+  <div class="glow b"></div><div class="grid"></div>
+  <div class="pad">
+    <div class="kicker">What I'd tell any PM</div>
+    <h1>Three things, learned the hard way.</h1>
+    <div class="lessons">
+      <div class="lesson"><div class="i">1</div><div class="t"><b>Define what "wrong" costs</b> before you pick a model. In a regulated setting it is an incident, not an NPS dip — and that decides your architecture.</div></div>
+      <div class="lesson"><div class="i">2</div><div class="t"><b>Write the test set before the feature.</b> Ten deliberately unanswerable questions shaped this product more than any prompt.</div></div>
+      <div class="lesson"><div class="i">3</div><div class="t"><b>Report the metric that can embarrass you.</b> A demo that cannot fail is not evidence.</div></div>
+    </div>
+    <div class="chiplabel">And the artefacts a hiring manager actually reads</div>
+    <div class="chips">
+      <div class="chip">Charter</div>
+      <div class="chip">Business case</div>
+      <div class="chip">Requirements</div>
+      <div class="chip">RAID log</div>
+      <div class="chip">Governance</div>
+      <div class="chip">Adoption plan</div>
+    </div>
+    <div class="cta">
+      <div class="u">github.com/arunkaipro-bot/policy-rag</div>
+      <div class="s">Code, evaluation set and every number — including the misses.</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
