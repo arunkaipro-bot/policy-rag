@@ -52,3 +52,11 @@ The corpus does **not** cover the following, and the evaluation set tests that t
 ## Known limitation
 
 The documents are authored, not sourced from a real policy library. Language is therefore more uniform than a genuine corpus — stated openly in the README and `docs/governance.md`.
+
+## Licence
+
+The code is MIT (see the repository `LICENSE`). The policy documents in
+`data/raw/synthetic/` are original works authored for this project and are
+released under the same MIT licence. They describe a fictional 60-bed
+residential care home. Any resemblance to the policies of a real organization
+is coincidental. No patient information is included.
