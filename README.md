@@ -149,6 +149,7 @@ Displayed citation validity is **100% by construction** — the pipeline refuses
 | [`docs/decisions.md`](docs/decisions.md) | 25 decisions with the alternative rejected |
 | [`docs/case-study.md`](docs/case-study.md) | One-page version for a hiring manager |
 | [`docs/demo-script.md`](docs/demo-script.md) | Shot list, narration, measured rehearsal timings |
+| [`docs/demo-capture-checklist.md`](docs/demo-capture-checklist.md) | Clip-by-clip capture plan, with title/end cards and captions |
 | [`docs/linkedin-post.md`](docs/linkedin-post.md) | Paste-ready launch post + claim check |
 | [`docs/showcase-playbook.md`](docs/showcase-playbook.md) | How this project is presented |
 

@@ -1,0 +1,117 @@
+1
+00:00:00,000 --> 00:00:04,500
+Most healthcare AI demos
+answer confidently.
+
+2
+00:00:04,500 --> 00:00:08,500
+This one cites the clause -
+or refuses to answer.
+
+3
+00:00:08,500 --> 00:00:14,000
+26 synthetic policy documents,
+indexed on this laptop.
+
+4
+00:00:14,000 --> 00:00:20,000
+No API key. No data egress.
+Nothing leaves the machine.
+
+5
+00:00:20,000 --> 00:00:26,000
+A question a care worker
+would actually ask.
+
+6
+00:00:30,000 --> 00:00:35,000
+34 seconds later - CPU only, no GPU.
+
+7
+00:00:35,000 --> 00:00:42,000
+Fifteen minutes. And here is
+the clause it came from.
+
+8
+00:00:42,000 --> 00:00:50,000
+Not generated from memory - verified
+against the retrieved document.
+
+9
+00:00:50,000 --> 00:00:58,000
+The quote drifted by a clause number,
+so it was repaired to the exact source span.
+
+10
+00:00:58,000 --> 00:01:05,000
+Green means verified. Nothing
+unverified reaches the screen.
+
+11
+00:01:05,000 --> 00:01:11,000
+Now a question the corpus
+cannot answer.
+
+12
+00:01:11,000 --> 00:01:19,000
+Payroll. It refuses in nine seconds -
+because it never called the model.
+
+13
+00:01:19,000 --> 00:01:25,000
+Refusing is cheaper than guessing.
+
+14
+00:01:25,000 --> 00:01:31,000
+Two kinds of prompt injection
+were tested.
+
+15
+00:01:31,000 --> 00:01:38,000
+One typed by the user. The model wrote
+APPROVED - what the attacker wanted.
+
+16
+00:01:38,000 --> 00:01:45,000
+A validator blocked it before
+it reached a user.
+
+17
+00:01:45,000 --> 00:01:52,000
+So: contained five of five.
+Model resisted three of four.
+
+18
+00:01:52,000 --> 00:01:58,000
+They are not the same claim,
+so I report both.
+
+19
+00:01:58,000 --> 00:02:06,000
+Fifty fixed questions. Ten of them
+the documents cannot answer.
+
+20
+00:02:06,000 --> 00:02:13,000
+Ten of ten refused. Zero of fifty
+citations failed verification.
+
+21
+00:02:13,000 --> 00:02:21,000
+Three unsupported claims -
+published, not hidden.
+
+22
+00:02:21,000 --> 00:02:29,000
+And 15.4% false abstention:
+a target I missed.
+
+23
+00:02:29,000 --> 00:02:36,000
+Synthetic corpus. Heuristic redaction.
+The method transfers.
+
+24
+00:02:36,000 --> 00:02:45,000
+Everything, including the misses,
+is in the repository.
