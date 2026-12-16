@@ -10,6 +10,10 @@ A retrieval-augmented assistant over healthcare policy documents that:
 - enforces **role-based retrieval** (staff vs admin documents);
 - is measured against a published **50-question evaluation set**, including questions the corpus deliberately cannot answer.
 
+![The policy assistant answering a medication question, with the verified citation to MED-001 section 5 open](docs/video/answer-citation.png)
+
+*The real interface, not a mock-up: an answer with its source clause, quote repaired to the exact span, 13.5 s on a CPU.*
+
 Built as a portfolio project for **AI Program / Project / Product Manager** roles. The code is the working evidence; the charter, business case, RAID log, governance assessment and adoption plan in [`docs/`](docs/) are the deliverable a hiring manager actually reads.
 
 ---
@@ -54,8 +58,9 @@ Two properties are deliberate:
 | Evaluation runs + published metrics | ✅ |
 | Fresh clone to running app (M-11) | ✅ 5.1 min |
 | Case study | ✅ |
+| Launch kit — 6-slide carousel + post copy | ✅ [`docs/video/carousel.pdf`](docs/video/carousel.pdf) |
 | Second-rater agreement | ⬜ |
-| Demo video, LinkedIn write-up | ⬜ |
+| 3-minute video walkthrough | ⬜ optional; the carousel is the camera-free substitute |
 
 ## Quickstart
 

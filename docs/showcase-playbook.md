@@ -26,7 +26,7 @@ A repo full of tutorials answers none of these. One small project with a charter
 |---|---|---|---|---|
 | 0 | **Positioning line** | Everyone | 5 s | States who you are and what you prove |
 | 1 | **GitHub README** | Recruiter, engineer | 60 s | Problem → demo → numbers → how to run |
-| 2 | **3-minute demo video** | Hiring manager | 3 min | Shows the refusal, not just the happy path |
+| 2 | **Six-slide carousel** (or 3-min video) | Hiring manager | 60 s | Shows the refusal, not just the happy path |
 | 3 | **One-page case study** | Hiring manager, director | 5 min | Decision → build → result → limitation |
 | 4 | **LinkedIn post** | Network, recruiters | 45 s | One insight + one number + repo link |
 | 5 | **Resume section** | ATS + screener | 15 s | 2–3 XYZ bullets with links |
@@ -81,7 +81,7 @@ Shorter variant for LinkedIn headline:
 
 > One-sentence hook that names the problem, not the tech.
 
-![demo](docs/demo.gif)
+![demo](docs/video/answer-citation.png)
 
 **What it does:** 3 bullets max.
 **Why it matters:** 2 lines with the cost of the status quo.
@@ -105,6 +105,10 @@ Shorter variant for LinkedIn headline:
 | Links | Repo, demo, governance doc | 3 links |
 
 ### 5.4 Demo video script (3 minutes)
+
+> **If you cannot record**, the six-slide document carousel in `docs/video/carousel.pdf` covers
+> the same beats in one upload: problem, design, a live-looking screenshot, the numbers, the
+> lessons. It is the recommended default until a video exists.
 
 1. **0:00–0:20** Problem, in the user's words.
 2. **0:20–0:40** What you built, one sentence.
@@ -202,7 +206,7 @@ Cadence matters more than volume. Five focused posts beat one launch announcemen
 - [ ] GitHub **profile README** (a 6-line bio + three pinned project cards)
 - [ ] Three repos pinned, each with a description and topics
 - [ ] Portfolio page (Notion is fine; GitHub Pages later) linking all projects in one place
-- [ ] LinkedIn **Featured** section: demo video, case study, portfolio page
+- [ ] LinkedIn **Featured** section: carousel/deck, case study, portfolio page
 - [ ] LinkedIn headline and About section mention AI delivery + regulated domain
 - [ ] One-page **PDF portfolio brief** attached to applications
 - [ ] Resume links resolve (test them logged-out)

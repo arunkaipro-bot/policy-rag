@@ -68,6 +68,7 @@ Full assessment: [`governance.md`](governance.md).
 ## Links
 
 - Repository: https://github.com/arunkaipro-bot/policy-rag
-- 3-minute demo: *(add)*
+- Six-slide overview (PDF): [`video/carousel.pdf`](video/carousel.pdf)
+- Launch post and claim check: [`linkedin-post.md`](linkedin-post.md)
 - Governance assessment: [`governance.md`](governance.md)
 - Decision log: [`decisions.md`](decisions.md)
